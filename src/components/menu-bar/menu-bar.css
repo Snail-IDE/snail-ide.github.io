@@ -8,30 +8,17 @@
     justify-content: space-between;
     flex-wrap: nowrap;
 
-    /*
-        For most things, we shouldn't explicitly set height, and let the
-        content push the element to whatever fits. Using a fixed height
-        instead, will help us subtract the value we assign from the body,
-        adding up to a perfect 100%. This means we don't need to set
-        overflow: hidden, which makes it hard to debug. border-box
-        simplifies by all of this by removing padding from the equation.
-    */
     box-sizing: border-box;
     height: $menu-bar-height;
 
-    /*
-        @todo: This adds ~20px in Chrome, when scrolling to the right,
-        but fixes [FFx + Safari] [resize window down + scroll to the right] bug.
-        width: 100%;
-    */
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: $menu-bar-standard-font-size;
     font-weight: bold;
-    background-color: $motion-primary;
+    background-color: #ff69b4;
     color: $ui-white;
 }
 [theme="dark"] .menu-bar {
-    background-color: $motion-primary-dark;
+    background-color: #ff69b4;
 }
 
 .main-menu {
@@ -44,7 +31,7 @@
 }
 
 .scratch-logo {
-    height:  1.6rem;
+    height: 1.6rem;
     vertical-align: middle;
 }
 
@@ -53,7 +40,7 @@
 }
 
 .language-icon {
-    height:  1.5rem;
+    height: 1.5rem;
     vertical-align: middle;
 }
 
@@ -119,11 +106,11 @@
 }
 
 .feedback-link {
-    color: $motion-primary !important;
+    color: #ff69b4 !important;
     text-decoration: none;
 }
 [theme="dark"] .feedback-link {
-    color: $motion-primary-dark !important;
+    color: #ff69b4 !important;
 }
 
 .feedback-button {
@@ -146,7 +133,7 @@
 }
 
 .remix-button {
-    background-color: $pen-primary
+    background-color: $pen-primary;
 }
 
 .remix-button-icon {
@@ -207,22 +194,23 @@
 }
 
 .mystuff > a {
-  background-repeat: no-repeat;
-  background-position: center center;
-  background-size: 45%;
-  padding-right: 10px;
-  padding-left: 10px;
-  width: 30px;
-  overflow: hidden;
-  text-indent: 50px;
-  white-space: nowrap;
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: 45%;
+    padding-right: 10px;
+    padding-left: 10px;
+    width: 30px;
+    overflow: hidden;
+    text-indent: 50px;
+    white-space: nowrap;
 }
+
 .mystuff > a:hover {
-  background-size: 50%;
+    background-size: 50%;
 }
 
 .mystuff > a {
-  background-image: url("/images/mystuff.png");
+    background-image: url("/images/mystuff.png");
 }
 
 .about-icon {
@@ -231,7 +219,6 @@
     vertical-align: middle;
 }
 
-/* tw: styles to override <a> styles */
 .menu-item-link {
     color: $ui-white !important;
     text-decoration: none;
