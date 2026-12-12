@@ -135,6 +135,7 @@ class GUI extends React.Component {
                                 <li>AND NUMBERBLOCKS!!!</li>
                                 <li>Did I forget about something? You can easily load Snail IDE projects! (they might be an error) </li>
                             </ul>
+                            <img src="https://ktwnumbermod.github.io/images/numberblockktwcreatesproject.svg" alt="404" width="620"
                             <i>Enjoy programming! :) </i>
                             <p>By using this mod, you agree to follow the Privacy Policy and Terms of Service. </p>
                             <p>Ketey IDE was developed by Keyethewizard44, prankapple and other contributers and KTWNumberMod is the same as the Ketey IDE </p>
