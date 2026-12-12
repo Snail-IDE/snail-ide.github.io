@@ -15,8 +15,8 @@ import log from '../lib/log';
 const getProjectTitleFromFilename = fileInputFilename => {
     if (!fileInputFilename) return '';
     // only parse title with valid scratch project extensions
-    // (.sb, .sb2, .sb3, .pm, and .pmp)
-    const matches = fileInputFilename.match(/^(.*)(\.sb[23]?|\.pm|\.pmp|\.snail)$/);
+    // (.sb, .sb2, .sb3, .pm, .pmp and .snail)
+    const matches = fileInputFilename.match(/^(.*)(\.sb[23]?|\.pm|\.pmp|\.snail|\.number)$/);
     if (!matches) return '';
     return matches[1].substring(0, 100); // truncate project title to max 100 chars
 };
@@ -252,7 +252,7 @@ const getProjectFilename = (curTitle, defaultTitle) => {
     if (!filenameTitle || filenameTitle.length === 0) {
         filenameTitle = defaultTitle;
     }
-    return `${filenameTitle.substring(0, 100)}.snail`;
+    return `${filenameTitle.substring(0, 100)}.number`;
 };
 
 SB3Downloader.propTypes = {
