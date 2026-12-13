@@ -218,17 +218,24 @@ const Footer = () => (
                         <FormattedMessage
                             defaultMessage="Scratch Studio"
                             description="Link to scratch studio"
-                            id="tw.snail-studio"
+                            id="tw.numberblocks-studio"
                         />
                     </a>
                     <a href="https://scratch.mit.edu/discuss/topic/689165/">
                         <FormattedMessage
                             defaultMessage="Scratch Forum Topic"
-                            description="Link to the Scratch forum topic for Snail IDE"
+                            description="Link to the Scratch forum topic for KTWNumberMod"
                             id="si.scratch-forum-topic"
                         />
+                        </a>
+                    <a href="https://dashblocks.org/studio#147">
+                        <FormattedMessage
+                            defaultMessage="DashBlocks Studio"
+                            description="Link to the DashBlocks Studio"
+                            id="si.dash-studio"
+                        />
                     </a>
-                    <a href="https://snailshare.vercel.app">
+                    <a href="https://ktwnumbermod.github.io/KTWNumberMod-Website">
                         <FormattedMessage
                             defaultMessage="Homepage"
                             description="Link to homepage"
@@ -249,7 +256,7 @@ class Interface extends React.Component {
             loginData: {}
         }
         window.addEventListener('message', (event) => {
-            if (event.origin !== 'https://snailshare.vercel.app/') return;
+            if (event.origin !== 'https://ktwnumbermod.github.io/KTWNumberMod-Website/') return;
                this.setState({ loginData: event.data });
                console.log(event.data);
             }
