@@ -60,7 +60,7 @@ class ShareButton extends React.Component {
         this.handleMessageEvent(e);
     }
     async handleMessageEvent(e) {
-        if (!e.origin.startsWith(`https://www.snail-ide.com`)) {
+        if (!e.origin.startsWith(`https://ktwnumbermod.github.io/KTWNumberMod-Website`)) {
             return;
         }
 
