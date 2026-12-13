@@ -54,17 +54,17 @@ const Credits = () => (
     <main className={styles.main}>
         <header className={styles.headerContainer}>
             <h1 className={styles.headerText}>
-                Snail IDE Credits
+                KTWNumberMod Credits
             </h1>
         </header>
         <section>
-            <h1>Snail IDE</h1>
+            <h1>KTWNumberMod</h1>
         </section>
         <section>
             <h2>Thank you</h2>
             <p>
-                Without TurboWarp and PenguinMod, Snail IDE may have never existed.
-                Thank you to everyone who worked on Scratch, TurboWarp, and PenguinMod
+                Without TurboWarp, PenguinMod, Snail IDE, MistWarp, Banana-Mod, CodeTorch, DashBlocks, 02 Engine, GaiaMod, AstraEditor and others, KTWNumberMod may have never existed.
+                Thank you to everyone who worked on Scratch, TurboWarp, PenguinMod, Snail IDE, MistWarp, Banana-Mod, CodeTorch, DashBlocks, 02 Engine, GaiaMod, AstraEditor and others. It means a lot to the developers.
                 you have made many people finally be able to make whatever they can imagine.
             </p>
             <a href="https://scratch.mit.edu/donate">
@@ -75,21 +75,21 @@ const Credits = () => (
                 Donate to support TurboWarp.
             </a>
             <h2>Developers</h2>
-            <b>Fun Fact: Snail IDE was originally made only by @Mr_rudy/nmsderp, but he still makes a majority of the commits! Eventually, BA4X joined the dev team. Then, @o97doge/ACat/someCatInTheWorld joined the dev team as well, after making a bunch of useful pull requests.</b>
+            <b>Fun Fact: Ketey IDE was originally made only by Keyethewizard/amadoucdiop-sketch, but he still makes a majority of the commits! Eventually, BA4X joined the dev team. Then, @o97doge/ACat/someCatInTheWorld joined the dev team as well, after making a bunch of useful pull requests.</b>
             <p>
-                Snail IDE is made by a small bunch of developers.
+                KTWNumberMod is made by a small bunch of developers.
                 A list is below, but you can also check <a href="https://github.com/orgs/Snail-IDE/people">our GitHub</a> incase this one is out of date.
             </p>
             <UserList users={UserData.snDev} />
             <p><i>The list order is randomized on each refresh.</i></p>
             <h2>Contriubuters</h2>
             <p>
-                Snail IDE is made by a small bunch of developers, but people will sometimes contribute!
+                KTWNumberMod is made by a small bunch of developers, but people will sometimes contribute!
             </p>
             <UserList users={UserData.snContributeCodeBerg} />
             <p><i>The list order is randomized on each refresh.</i></p>
             <p>
-                ♥ Without PenguinMod, Snail IDE would never exist, here the PenguinMod Dev Team is listed ♥
+                ♥ Without PenguinMod and Snail IDE, KTWNumberMod would never exist, here the PenguinMod Dev Team is listed ♥
                 A list is below, but you can also check <a href="https://github.com/orgs/penguinmod/people">their GitHub</a> incase this one is out of date. But not all devs are listed there.
             </p>
             <UserList users={UserData.pmDevelopers} />
@@ -97,28 +97,28 @@ const Credits = () => (
         </section>
         <section>
             <h2>Vercel</h2>
-            <p>We currently use <a href="https://vercel.com/">Vercel</a> to host Snail IDE.</p>
+            <p>We currently use <a href="https://vercel.com/">Github Pages</a> to host KTWNumberMod.</p>
             <a href="https://vercel.com/">
                 <img
-                    src="https://raw.githubusercontent.com/github/explore/3c66f1237835e0b877190fbea528d0ebece7bccf/topics/vercel/vercel.png"
+                    src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/collections/github-pages-examples/github-pages-examples.png"
                     width="160"
                     height="160"
                 />
             </a>
             <h2>Domain Provider</h2>
             <p>
-                <a href="https://snail-ide.com">snail-ide.com</a> is provided by <a href="https://scratch.mit.edu/users/dumorando/">dumorando</a>
+                <a href="https://ktwnumbermod.com">ktwnumbermod.com</a> is provided by <a href="https://scratch.mit.edu/users/Keyethewizard44/">Keyethewizard44</a>
             </p>
             <h2>Sound Effects</h2>
             <p>
-                Snail IDE has added some more sounds to the Sound Library.
+                Snail IDE has added some more sounds to the Sound Library. We also do this aswell.
                 Most Snail IDE sounds are
                 from <a href="https://freesound.org/">https://freesound.org/</a> and <a href="https://archive.org/">https://archive.org/</a> under
                 the Public Domain license. But we have also added some songs created by <a href="https://incompetech.com/">Kevin Macleod.</a>
             </p>
         </section>
         <section>
-            <h1>PenguinMod, TurboWarp and Snail IDE</h1>
+            <h1>PenguinMod, TurboWarp, KTWNumberMod and Snail IDE</h1>
         </section>
         <section>
             <h2>Extensions</h2>
@@ -205,8 +205,8 @@ const Credits = () => (
                 far more than we could hope to list here.
             </p>
             <p>
-                Unfortunately due to Snail IDE's small size, we have decided to mainly focus on English.
-                You can still use Snail IDE with the other languages, but they will not be updated at this time.
+                Unfortunately due to KTWNumberMod's small size, we have decided to mainly focus on English.
+                You can still use KTWNumberMod with the other languages, but they will not be updated at this time.
             </p>
         </section>
         <section>

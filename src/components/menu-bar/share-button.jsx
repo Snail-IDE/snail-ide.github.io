@@ -60,7 +60,7 @@ class ShareButton extends React.Component {
         this.handleMessageEvent(e);
     }
     async handleMessageEvent(e) {
-        if (!e.origin.startsWith(`https://www.snail-ide.com`)) {
+        if (!e.origin.startsWith(`https://ktwnumbermod.github.io/KTWNumberMod-Website`)) {
             return;
         }
 
@@ -127,7 +127,7 @@ class ShareButton extends React.Component {
             if (!available) {
                 // error?
                 console.warn('Project Server did not respond. Uploading is not available.');
-                alert('Uploading is currently unavailable. Please wait for the server to be restored.');
+                alert('Sorry, uploading projects will be currently unavalibale due to server issues. Please wait for the servers to be restored to KTWNumberMod.');
                 return;
             }
 
@@ -138,7 +138,7 @@ class ShareButton extends React.Component {
             }
 
             const url = location.origin;
-            const popup = window.open(`https://www.snail-ide.com/upload?name=${this.props.projectTitle}${remixPiece}`, '_blank');
+            const popup = window.open(`https:/ktwnumbermod.github.io/KTWNumberMod-Website/upload?name=${this.props.projectTitle}${remixPiece}`, '_blank');
             const imageUri = this.state.imageUri;
             popup.onload(async () => {
                 popup.postMessage({
