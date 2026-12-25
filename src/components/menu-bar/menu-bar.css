@@ -27,11 +27,11 @@
     font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-size: $menu-bar-standard-font-size;
     font-weight: bold;
-    background-color: $motion-primary;
+    background-color: #ff69b4;
     color: $ui-white;
 }
 [theme="dark"] .menu-bar {
-    background-color: $motion-primary-dark;
+    background-color: #ff69b4;
 }
 
 .main-menu {
@@ -177,7 +177,7 @@
 }
 
 .account-nav-menu, .mystuff-button {
-    padding: 0 .25rem;
+    padding: 0 0.25rem;
     display: flex;
     flex-direction: row;
     align-items: center;

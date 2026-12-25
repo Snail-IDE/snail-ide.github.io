@@ -15,13 +15,14 @@ $ui-black-transparent: var(--ui-black-transparent, $ui-black-transparent-default
 $text-primary: var(--text-primary, hsla(225, 15%, 40%, 1)); /* #575E75 */
 $text-primary-transparent: hsla(225, 15%, 40%, 0.75);
 
-$motion-primary: hsla(289, 100%, 54%, 1); /* #00c3ff */
-$motion-tertiary: hsla(289, 100%, 39%, 1); /* #007bc7 */
-$motion-transparent: hsla(289, 100%, 54%, 0.35); /* 35% transparent version of motion-primary */
-$motion-light-transparent: hsla(289, 100%, 54%, 0.15); /* 15% transparent version of motion-primary */
+/* Pink top-bar theme */
+$motion-primary: hsla(330, 85%, 62%, 1); /* #F65CB4 */
+$motion-tertiary: hsla(330, 70%, 48%, 1); /* #D92E8F */
+$motion-transparent: hsla(330, 85%, 62%, 0.35); /* 35% transparent version of motion-primary */
+$motion-light-transparent: hsla(330, 85%, 62%, 0.15); /* 15% transparent version of motion-primary */
 
 /* opt-in theme overrides */
-$motion-primary-dark: #57039c; /*top bar color when in dark mode #009CCC*/
+$motion-primary-dark: #7c0f46; /*top bar color when in dark mode*/
 $ui-primary-light: hsla(215, 100%, 95%, 1);
 $ui-secondary-light: hsla(215, 75%, 95%, 1);
 $ui-tertiary-light: hsla(215, 50%, 90%, 1);
@@ -49,4 +50,4 @@ $extensions-tertiary: hsla(203, 100%, 39%, 1);
 $extensions-transparent: hsla(194, 100%, 50%, 0.35); /* 35% transparent version of extensions-primary */
 $extensions-light: hsla(203, 100%, 39%, 1); /* opaque version of extensions-transparent, on white bg */
 
-$drop-highlight: hsla(289, 100%, 64%, 1); /* lighter than motion-primary */
+$drop-highlight: hsla(330, 100%, 72%, 1); /* lighter than motion-primary */
